@@ -4,5 +4,5 @@ Exercises
 
 Chapter 2
 
-* [1.1](https://github.com/kskulikova/KubernetesSubmissions/releases/tag/1.1)
-
+* [1.1](https://github.com/kskulikova/KubernetesSubmissions/tree/1.1)
+* [1.2](https://github.com/kskulikova/KubernetesSubmissions/tree/1.2)
